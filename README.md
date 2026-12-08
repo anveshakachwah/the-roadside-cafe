@@ -9,8 +9,8 @@ Open `index.html` in a browser. No build tools or dependencies are required.
 - `index.html` — page structure and content
 - `style.css` — responsive styling
 - `script.js` — mobile navigation, menu filters/search and reveal effects
-- `assets/menu.pdf` — supplied four-page menu
-- `assets/trs-poster.jpeg` — supplied TRS promotional poster
+- `menu.pdf` — supplied four-page menu
+- `trs-poster.jpeg` — supplied TRS promotional poster
 
 ## Publish with GitHub Pages
 1. Create a public GitHub repository, for example `the-roadside-cafe`.
